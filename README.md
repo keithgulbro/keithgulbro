@@ -1,4 +1,4 @@
-Engineering Manager & builder in Boulder, CO. Mostly working in Rust, Laravel, and Flutter.
+Engineering leader & builder in Boulder, CO. Mostly working in Rust, Laravel, and Flutter.
 
 Writing and projects at [keithgulbro.com](https://keithgulbro.com).
 
