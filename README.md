@@ -1,4 +1,4 @@
-I'm Keith Gulbro, an engineering leader in Boulder, Colorado. I studied accounting at Iowa State, taught myself to code, and never left.
+I'm Keith Gulbro, an engineering leader in Boulder, Colorado. I studied accounting at Iowa State, then taught myself to code and never went back.
 
 Most of what I build starts the same way. The existing option wasn't quite what I wanted, so I made my own.
 
