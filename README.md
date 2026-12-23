@@ -1,22 +1,21 @@
-Engineering leader & builder in Boulder, CO. Mostly working in Rust, Laravel, and Flutter.
+I'm Keith Gulbro, an engineering leader in Boulder, Colorado. I studied accounting at Iowa State, taught myself to code, and never left.
 
-Writing and projects at [keithgulbro.com](https://keithgulbro.com).
+Most of what I build starts the same way. The existing option wasn't quite what I wanted, so I made my own.
 
-### Open Source Contributions
+- [Outdoors](https://theoutdoorsapp.com) is a trip planner for trails, parks, and campgrounds across the US.
+- [Nomad Adjacent](https://nomadadjacent.com) is a marketplace for tiny homes, vans, cabins, and ADUs.
+- [MN Fair Guide](https://mnfairguide.com) is a guide to the Minnesota State Fair.
+- [Bankroll](https://apps.apple.com/us/app/bankroll-blackjack-practice/id6763960557) is a blackjack practice app.
 
-**Laravel for Rust**
-- [laravel/rust-framework#1064](https://github.com/laravel/rust-framework/pull/1064) — Ping idle shared Redis connections after process suspension
-- [laravel/rust-framework#1078](https://github.com/laravel/rust-framework/pull/1078) — Pass root certificates to `pg_dump` and `psql`
-- [laravel/rust-framework#1084](https://github.com/laravel/rust-framework/pull/1084) — Pass root certificates to `mysqldump` and `mysql`
+I've used Laravel since 2017. Lately I've been moving some of my own work onto Laravel for Rust, and I wrote about that in [Nine Years on Laravel PHP. Time to Knock the Rust Off.](https://keithgulbro.com/writing/time-to-knock-the-rust-off) More of my writing is on [keithgulbro.com](https://keithgulbro.com/writing).
 
-**Spatie (Rust)**
-- [spatie/laravel-medialibrary-rust#49](https://github.com/spatie/laravel-medialibrary-rust/pull/49) — Add `DiskProvider` hook for runtime disk resolution
-- [spatie/laravel-pdf-rust#30](https://github.com/spatie/laravel-pdf-rust/pull/30) — Bypass cache reads when PDF cache lifetime is zero
-- [spatie/laravel-permission-rust#33](https://github.com/spatie/laravel-permission-rust/pull/33) — Match assigned global and team roles by name
+### Upstream
 
-**delta**
-- [dandavison/delta#2463](https://github.com/dandavison/delta/pull/2463) — Don't treat `--word-diff=none` as a word diff
+A few fixes I've had merged:
 
-**Ecosystem**
-- [jakub-lipinski/oxidize-for-laravel#5](https://github.com/jakub-lipinski/oxidize-for-laravel/pull/5) — Match `PhpSanctum` session precedence in `PhpAccessToken` and `PhpAbilities`
-- [rivervo/laravel-cashier#4](https://github.com/rivervo/laravel-cashier/pull/4) — Read `current_period_end` from Stripe payloads on `cancel_at_period_end`
+- Laravel for Rust: [ping a shared Redis connection after the process was suspended](https://github.com/laravel/rust-framework/pull/1064), and pass the connection's root certificate to [pg_dump and psql](https://github.com/laravel/rust-framework/pull/1078) and to [mysqldump and mysql](https://github.com/laravel/rust-framework/pull/1084).
+- Spatie's Rust packages: [resolve media disks at runtime](https://github.com/spatie/laravel-medialibrary-rust/pull/49), [skip the PDF cache when its lifetime is zero](https://github.com/spatie/laravel-pdf-rust/pull/30), and [match global and team roles by name](https://github.com/spatie/laravel-permission-rust/pull/33).
+- [delta](https://github.com/dandavison/delta/pull/2463): stop treating `--word-diff=none` as a word diff.
+- Smaller ones in [oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel/pull/5) and [laravel-cashier](https://github.com/rivervo/laravel-cashier/pull/4).
+
+I'm also on [LinkedIn](https://www.linkedin.com/in/keithgulbro).
