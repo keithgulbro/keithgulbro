@@ -14,5 +14,9 @@ Writing and projects at [keithgulbro.com](https://keithgulbro.com).
 - [spatie/laravel-pdf-rust#30](https://github.com/spatie/laravel-pdf-rust/pull/30) — Bypass cache reads when PDF cache lifetime is zero
 - [spatie/laravel-permission-rust#33](https://github.com/spatie/laravel-permission-rust/pull/33) — Match assigned global and team roles by name
 
+**delta**
+- [dandavison/delta#2463](https://github.com/dandavison/delta/pull/2463) — Don't treat `--word-diff=none` as a word diff
+
 **Ecosystem**
 - [jakub-lipinski/oxidize-for-laravel#5](https://github.com/jakub-lipinski/oxidize-for-laravel/pull/5) — Match `PhpSanctum` session precedence in `PhpAccessToken` and `PhpAbilities`
+- [rivervo/laravel-cashier#4](https://github.com/rivervo/laravel-cashier/pull/4) — Read `current_period_end` from Stripe payloads on `cancel_at_period_end`
