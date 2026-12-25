@@ -1,15 +1,55 @@
+```text
+--------------------------------------------------------------------------
+                  *                                         *             
+      .                                      .                            
+                              ///-\\             /-\                 .    
+              //-\          //:.....\         ///:#.\\            //\\    
+          ////::##\\    -///:::::####\ ///-\//::::####\  //-\\ ///::##\   
+  ////---/::::::####////#::::::::#####/:::##::::::#####//::###/:::::###\  
+//::::###:::::::####::::#::::::::%%%##::::##::::::%%###::::###::::::####\-
+::::::###:::::--%%%%::::%:::-----%%%%%::::%%::----%%%%%::::%%%::::--%%%###
+------%%%-------%%%%----%---/##|-%%%%%----%%------%%%%%----%%%------%%%%%%
+------%%%---/##|%%%%----%-/==##|-%%%%%----%/##|---%%%%%----%%%------%%%%%%
+          /==##|         /:::##|         /==##|          /##|         /#| 
+         /:::##|        /----##|        /:::##|        /==##|       /==#| 
+       /-----##|      /======##|      /-----##|       /:::##|      /:::#| 
+      /======##|    /::::::::##|     /======##|     /-----##|     /----#| 
+    /::::::::##|   /---------##|   /::::::::##|   /=======##|   /======#| 
+   /---------##|  /==========##|  /---------##|  /::::::::##| /::::::::#| 
+ _===========##|_::::::::::::##|_===========##|_----------##|_---------#| 
+                                                                          
+,......,......,......,......,......,......,......,......,......,......,...
+  ^^^  ^^  ^^^   ^^  ^^   ^^^   ^^  ^^^   ^^  ^^   ^^^   ^^  ^^^   ^^  ^^ 
+  ^    ^    ^     ^       ^     ^    ^     ^       ^     ^    ^     ^     
+                                                                          
+--------------------------------------------------------------------------
+KEITH GULBRO  //  BOULDER, CO  40.0150° N  105.2705° W  ·  5,430 FT
+```
+
 I'm Keith Gulbro, an engineering leader in Boulder, Colorado. I studied accounting at Iowa State, then taught myself to code and never went back.
 
 Most of what I build starts the same way. The existing option wasn't quite what I wanted, so I made my own.
 
-- [Outdoors](https://theoutdoorsapp.com) is a trip planner for trails, parks, and campgrounds across the US.
-- [Nomad Adjacent](https://nomadadjacent.com) is a marketplace for tiny homes, vans, cabins, and ADUs.
-- [MN Fair Guide](https://mnfairguide.com) is a guide to the Minnesota State Fair.
-- [Bankroll](https://apps.apple.com/us/app/bankroll-blackjack-practice/id6763960557) is a blackjack practice app.
+## Built
 
-I've used Laravel since 2017. Lately I've been moving some of my own work onto Laravel for Rust, and I wrote about that in [Nine Years on Laravel PHP. Time to Knock the Rust Off.](https://keithgulbro.com/writing/time-to-knock-the-rust-off) More of my writing is on [keithgulbro.com](https://keithgulbro.com/writing).
+- [Outdoors](https://theoutdoorsapp.com) — Trip planner for trails, parks, and campgrounds across all 50 states.
+- [Nomad Adjacent](https://nomadadjacent.com) — Marketplace for tiny homes, vans, cabins, and ADUs.
+- [MN Fair Guide](https://mnfairguide.com) — Guide to the Minnesota State Fair.
+- [OSRS Mate](https://keithgulbro.com/projects/tools-for-old-school-runescape) — Hiscores, GE prices, quest guides, and combat calc for Old School RuneScape. iOS and Android.
+- [Bankroll](https://apps.apple.com/us/app/bankroll-blackjack-practice/id6763960557) — Blackjack practice app.
 
-### Upstream
+## Writing
+
+I've used Laravel since 2017. Lately I've been moving some of my own work onto Laravel for Rust.
+
+- [Nine Years on Laravel PHP. Time to Knock the Rust Off.](https://keithgulbro.com/writing/time-to-knock-the-rust-off)
+- [How I Actually Work With Agents](https://keithgulbro.com/writing/how-i-actually-work-with-agents)
+- [Anybody Can Build an App Now](https://keithgulbro.com/writing/anybody-can-build-an-app-now)
+- [Christmas in Varrock, and a Holiday Tribute in OSRS Mate](https://keithgulbro.com/writing/christmas-in-varrock-and-in-osrs-mate)
+
+The rest of the journal is at [keithgulbro.com/writing](https://keithgulbro.com/writing).
+
+## Upstream
 
 A few fixes I've had merged:
 
@@ -18,4 +58,6 @@ A few fixes I've had merged:
 - [delta](https://github.com/dandavison/delta/pull/2463): stop treating `--word-diff=none` as a word diff.
 - Smaller ones in [oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel/pull/5) and [laravel-cashier](https://github.com/rivervo/laravel-cashier/pull/4).
 
-I'm also on [LinkedIn](https://www.linkedin.com/in/keithgulbro).
+---
+
+[keithgulbro.com](https://keithgulbro.com)  ·  [LinkedIn](https://www.linkedin.com/in/keithgulbro)  ·  [Instagram](https://www.instagram.com/keithgulbro)
